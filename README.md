@@ -45,6 +45,9 @@ usuarios, y genera reportes Markdown con códigos de salida para CI/CD. Incluye 
 auditoría en 9 capas** (OWASP Top 10, JWT, Docker/Nginx, fail2ban + Cloudflare), con la que certifico
 productos SaaS en producción.
 
+🐳 **Disponible como imagen Docker** (amd64/arm64, sin root):
+`docker run --rm ghcr.io/edwinbm/auditoria-seguridad-web --target https://mi-app.com --autorizado`
+
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-Top_10-000000?style=flat&logo=owasp&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
