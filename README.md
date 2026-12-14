@@ -18,8 +18,11 @@ que trabajo sean confiables y seguros.
 
 ## 🔧 Lo que hago
 
-- 🏠 **Domótica:** integración de sistemas de automatización residencial y comercial
-- 🌐 **Redes:** diseño, configuración y soporte de redes
+- 💻 **Desarrollo de software SaaS:** plataformas web y móviles en producción (ver abajo)
+- 🏠 **Domótica:** control de iluminación con Lutron, automatización con Savant
+- ❄️ **Climatización:** integración de aire acondicionado con CoolAutomation y Airzone
+- 🌐 **Redes:** diseño, configuración y soporte con Ubiquiti (UniFi) y Netgear
+- ☎️ **Telefonía IP:** centrales telefónicas Grandstream
 - 🛡️ **Ciberseguridad:** aseguramiento de sistemas, redes y dispositivos con Linux/Kali
 - 🐍 **Desarrollo en Python:** aplicaciones, herramientas, scripts y juegos
 - ⚙️ **Automatización:** de procesos e integración de equipos y sistemas
@@ -34,12 +37,47 @@ que trabajo sean confiables y seguros.
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat&logo=oracle&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
-**Áreas:** Electrónica · Domótica · Redes · Ciberseguridad · Automatización · Integración de sistemas
+![Lutron](https://img.shields.io/badge/Lutron-iluminaci%C3%B3n-1F4E79?style=flat)
+![Savant](https://img.shields.io/badge/Savant-dom%C3%B3tica-333333?style=flat)
+![CoolAutomation](https://img.shields.io/badge/CoolAutomation-climatizaci%C3%B3n-0096D6?style=flat)
+![Airzone](https://img.shields.io/badge/Airzone-climatizaci%C3%B3n-00A3E0?style=flat)
+![Ubiquiti](https://img.shields.io/badge/Ubiquiti-redes-0559C9?style=flat&logo=ubiquiti&logoColor=white)
+![Netgear](https://img.shields.io/badge/Netgear-redes-2C2C2C?style=flat&logo=netgear&logoColor=white)
+![Grandstream](https://img.shields.io/badge/Grandstream-telefon%C3%ADa_IP-E2231A?style=flat)
 
-## ⭐ Proyecto destacado
+**Áreas:** Electrónica · Domótica · Climatización · Redes · Telefonía IP · Ciberseguridad · Desarrollo SaaS · Integración de sistemas
+
+## 🚀 Productos SaaS que he desarrollado
+
+### [🩺 SaludMix](https://saludmix.com) · saludmix.com
+Software de gestión para consultorios y profesionales de la salud (comenzando por odontología):
+pacientes, citas, recetas en PDF y cobros (POS). **Multi-tenant**, multi-especialidad y diseñado con
+**políticas de seguridad HIPAA** para la confidencialidad de los datos médicos, con auditorías de
+seguridad propias.
+`React` `Vite` `Tailwind` `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `JWT` `Nginx` `Oracle Cloud`
+
+### [🚌 Mobyra Go](https://mobyra-go.com) · mobyra-go.com
+Plataforma de movilidad inteligente: todos los transportes de la ciudad (metro, teleférico, buses
+urbanos e interurbanos) en una sola app. Boletos **QR y NFC**, seguimiento **GPS en tiempo real**,
+billetera digital y panel de analítica para operadores. Seguridad con firmas **ECDSA P-256**, JWT y MFA.
+`Flutter` `Next.js` `Python` `FastAPI` `PostgreSQL/PostGIS` `Redis` `WebSockets` `Docker` `Leaflet/OpenStreetMap`
+
+> El código de estos productos es privado; puedo mostrar demos y detalles técnicos en una entrevista.
+
+## ⭐ Proyecto open source destacado
 
 ### [🎮 Academia de Chip](https://github.com/Edwinbm/academia-de-chip)
 
