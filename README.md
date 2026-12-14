@@ -27,7 +27,7 @@ que trabajo sean confiables y seguros.
 | 🛡️ Ciberseguridad | [Auditoría de Seguridad Web](https://github.com/Edwinbm/auditoria-seguridad-web) | Herramienta CLI + metodología de auditoría en 9 capas | ✅ Abierto |
 | 💻 Desarrollo SaaS | [SaludMix](https://saludmix.com) | Gestión de consultorios médicos (multi-tenant, HIPAA) | 🔒 Privado · en producción |
 | 💻 Desarrollo SaaS | [Mobyra Go](https://mobyra-go.com) | Plataforma de movilidad urbana: boletos QR/NFC, GPS | 🔒 Privado · en producción |
-| 🏠 Domótica e integración | Proyectos de integración | Iluminación, climatización, redes y telefonía IP | 🔜 Próximamente |
+| 🏠 Domótica e integración | [Savant ⇄ Ezlo Bridge](https://github.com/Edwinbm/savant-ezlo-bridge) | Integración de hubs Ezlo (Z-Wave) con Savant + mantenimiento del Pro Host | ✅ Abierto |
 | 🎓 Educación | [Academia de Chip](https://github.com/Edwinbm/academia-de-chip) | 6 juegos educativos en español para niños de 9+ | ✅ Abierto |
 
 ---
@@ -109,7 +109,18 @@ todo funcione junto, de forma confiable y segura.
 ![Netgear](https://img.shields.io/badge/Netgear-redes-2C2C2C?style=flat&logo=netgear&logoColor=white)
 ![Grandstream](https://img.shields.io/badge/Grandstream-telefon%C3%ADa_IP-E2231A?style=flat)
 
-> 🔜 Pronto publicaré herramientas y scripts de integración en este segmento.
+### [Savant ⇄ Ezlo Bridge](https://github.com/Edwinbm/savant-ezlo-bridge)
+Herramientas probadas en instalaciones reales para integrar hubs **Ezlo** (cerraduras, luces, clima y
+garajes Z-Wave) con **Savant**:
+- un *Script Bridge* nativo en Ruby que ejecuta los drivers de los perfiles Savant;
+- un asistente de instalación, control y diagnóstico;
+- un monitor que mantiene estable el Pro Host.
+
+Antes de publicarlo lo audité y le corregí una escalada de privilegios y una inyección de comandos.
+
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Z-Wave](https://img.shields.io/badge/Z--Wave-1B3D6D?style=flat)
 
 ---
 
