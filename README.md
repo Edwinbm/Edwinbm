@@ -77,6 +77,14 @@ billetera digital y panel de analítica para operadores. Seguridad con firmas **
 
 > El código de estos productos es privado; puedo mostrar demos y detalles técnicos en una entrevista.
 
+## 🛡️ Ciberseguridad
+
+### [Auditoría de Seguridad Web](https://github.com/Edwinbm/auditoria-seguridad-web)
+Herramienta CLI en Python para auditar aplicaciones web y APIs REST: TLS, headers, control de acceso,
+rate limiting, inyección SQL, CORS, path traversal, secretos expuestos y enumeración de usuarios, con
+reportes Markdown y códigos de salida para CI/CD. Incluye mi **metodología de auditoría en 9 capas**
+(OWASP Top 10, JWT, Docker/Nginx, fail2ban + Cloudflare), usada para certificar productos SaaS en producción.
+
 ## ⭐ Proyecto open source destacado
 
 ### [🎮 Academia de Chip](https://github.com/Edwinbm/academia-de-chip)
