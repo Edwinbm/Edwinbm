@@ -8,8 +8,8 @@ Hoy me especializo en **ciberseguridad** para garantizar que los sistemas con lo
 que trabajo sean confiables y seguros.
 
 > 🇺🇸 *Electronics Engineer, developer and systems integrator. I work with home
-> automation, networks and cybersecurity, and I build Python tools, automation,
-> algorithmic trading systems and open-source educational software.
+> automation, networks and cybersecurity, and I build Python tools, automation
+> and open-source educational software.
 > Spanish (native) · English (intermediate).*
 
 💼 **Abierto a oportunidades** · 📫 [ing.edwinbm@gmail.com](mailto:ing.edwinbm@gmail.com)
@@ -23,7 +23,6 @@ que trabajo sean confiables y seguros.
 - 🛡️ **Ciberseguridad:** aseguramiento de sistemas, redes y dispositivos con Linux/Kali
 - 🐍 **Desarrollo en Python:** aplicaciones, herramientas, scripts y juegos
 - ⚙️ **Automatización:** de procesos e integración de equipos y sistemas
-- 📈 **Trading algorítmico:** sistemas automáticos sobre MetaTrader 5
 - 🧰 **Soporte técnico:** hardware, sistemas operativos y redes
 - 🎓 **Educación tecnológica:** material didáctico para enseñar tecnología a niños y adultos
 
@@ -35,7 +34,6 @@ que trabajo sean confiables y seguros.
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![MetaTrader 5](https://img.shields.io/badge/MetaTrader_5-0B5394?style=flat)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
